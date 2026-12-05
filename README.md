@@ -10,10 +10,10 @@
 
 ### Projects
 
-| Project       | Description                   | Role                     | Repository                                                                                       |
-|:---:|:---:|:---:|:---:|
-| **HUFS Chatbot**    | HUFS Chatbot              | FE, BE (Solo)                     | [FE](https://github.com/kwak513/HUFS-BOT-FE), [BE](https://github.com/kwak513/HUFS-BOT-BE)       |
-| **Business Intelligence Dashboard** | Business Intelligence Dashboard              | FE, BE (Solo)                     | [FE](https://github.com/kwak513/CHART-BOARD-FE), [BE](https://github.com/kwak513/CHART-BOARD-BE) |
+| Project       |  Role                     | Repository                                                                                       |
+|:---:|:---:|:---:|
+| **HUFS Chatbot**    | FE, BE (Solo)                     | [FE](https://github.com/kwak513/HUFS-BOT-FE), [BE](https://github.com/kwak513/HUFS-BOT-BE)       |
+| **Business Intelligence Dashboard** |  FE, BE (Solo)                     | [FE](https://github.com/kwak513/CHART-BOARD-FE), [BE](https://github.com/kwak513/CHART-BOARD-BE) |
 
 ---
 
